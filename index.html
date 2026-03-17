@@ -1,0 +1,35 @@
+ <!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Tetris Mobile Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h3>Рахунок: <span id="score">0</span></h3>
+        <div class="grid">
+            <script>
+                for (let i = 0; i < 200; i++) document.write('<div></div>');
+                for (let i = 0; i < 10; i++) document.write('<div class="taken"></div>');
+            </script>
+        </div>
+
+        <div class="mobile-controls">
+            <button class="btn-left">←</button>
+            <div class="center-controls">
+                <button class="btn-rotate">↻</button>
+                <button class="btn-down">↓</button>
+            </div>
+            <button class="btn-right">→</button>
+        </div>
+
+        <div class="menu-controls">
+            <button id="pause-button">Пауза</button>
+            <button id="restart-button">Знову</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
